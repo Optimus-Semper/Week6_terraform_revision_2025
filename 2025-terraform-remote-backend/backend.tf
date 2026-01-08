@@ -1,9 +1,9 @@
 terraform {
   backend "s3" {
-    bucket = "wk6-revision2025-s3-terraform"
+    bucket = ""
     key    = "dev/terraform.tfstate"
     region = "us-east-1"
-    dynamodb_table = "terraform2025-lock"
+    dynamodb_table = ""
     encrypt = true
   }
 }
